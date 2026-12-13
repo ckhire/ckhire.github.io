@@ -1,0 +1,30 @@
+---
+layout: default
+title: Blog
+body_class: page-blog
+permalink: /blog/
+---
+<section class="hero hero--small">
+  <div class="container">
+    <p class="section-label">Blog</p>
+    <h1 class="hero__title hero__title--small">Notes from the <span class="gradient-text">GPU trenches</span></h1>
+    <p class="hero__lead">CUDA kernels, trackers that lose people in crowds, MLOps that actually stuck, and lessons in AI system design.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="filters" role="toolbar" aria-label="Filter by topic">
+      <button class="filter is-active" data-filter="all">All <span>{{ site.posts | size }}</span></button>
+      {% for t in site.topics %}
+        {% assign n = site.posts | where: "topic", t | size %}
+        <button class="filter" data-filter="{{ t | slugify }}">{{ t }} <span>{{ n }}</span></button>
+      {% endfor %}
+    </div>
+
+    <div class="post-grid" id="posts">
+      {% for p in site.posts %}{% include post-card.html post=p %}{% endfor %}
+    </div>
+    <p class="empty muted" hidden>Nothing here yet. Give me a weekend.</p>
+  </div>
+</section>

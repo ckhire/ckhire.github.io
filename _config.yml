@@ -1,0 +1,41 @@
+title: Chaitanya Khire
+tagline: HPC & AI Engineer · Agentic AI · Healthcare AI
+description: >-
+  HPC and AI engineer building GPU solvers, agentic AI systems and
+  compliant healthcare software. Notes on CUDA, tracking, MLOps and AI system design.
+url: https://ckhire.github.io
+baseurl: ""
+author: Chaitanya Khire
+email: ckhire91@gmail.com
+github: ckhire
+linkedin: chaitanya-khire-7b35419a
+resume: https://resume.io/r/DtVYeBl6O
+
+# Enquiry form: create a free form at https://formspree.io and paste its ID (e.g. "xyzabcd").
+# Until then, the form opens the visitor's email app with the message filled in.
+formspree_id: ""
+
+# Blog topics, in display order
+topics:
+  - GPU & CUDA
+  - Tracking
+  - MLOps & DevOps
+  - AI System Design
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+exclude:
+  - README.md

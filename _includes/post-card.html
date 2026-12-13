@@ -1,0 +1,15 @@
+{% assign p = include.post %}
+{% assign words = p.content | strip_html | number_of_words %}
+{% assign mins = words | divided_by: 200 | plus: 1 %}
+{% assign topic_slug = p.topic | slugify %}
+<article class="card post-card" data-topic="{{ topic_slug }}">
+  <a class="post-card__link" href="{% if p.external_url %}{{ p.external_url }}{% else %}{{ p.url | relative_url }}{% endif %}"{% if p.external_url %} target="_blank" rel="noopener"{% endif %}>
+    <div class="post-card__meta">
+      <span class="chip chip--{{ topic_slug }}">{{ p.topic }}</span>
+      <span class="nowrap">{{ p.date | date: '%b %Y' }} · {% if p.external_url %}On GitHub ↗{% else %}{{ mins }} min read{% endif %}</span>
+    </div>
+    <h3 class="post-card__title">{{ p.title }}</h3>
+    <p class="post-card__summary">{{ p.summary }}</p>
+    <span class="post-card__more">Read →</span>
+  </a>
+</article>

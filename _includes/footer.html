@@ -1,0 +1,12 @@
+<footer class="footer">
+  <div class="footer__inner">
+    <p>© {{ 'now' | date: '%Y' }} {{ site.author }} · Built with Jekyll and too much coffee.</p>
+    <p class="footer__links">
+      <a href="https://github.com/{{ site.github }}">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin }}">LinkedIn</a>
+      <a href="mailto:{{ site.email }}">Email</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </p>
+  </div>
+</footer>
+<script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>

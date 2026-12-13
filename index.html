@@ -1,0 +1,118 @@
+---
+layout: default
+body_class: page-home
+---
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow"><span class="dot"></span> HPC Specialist at Emtensor · Pune, India</p>
+    <h1 class="hero__title">Hi, I'm Chaitanya.<br><span class="gradient-text">I make GPUs work hard</span><br>and AI agents work responsibly.</h1>
+    <p class="hero__lead">HPC and AI engineer with 11 years of building things that have to be fast, correct and, in healthcare, compliant too.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contact">Start a conversation</a>
+      <a class="btn btn--ghost" href="{{ '/blog/' | relative_url }}">Read the blog</a>
+      <a class="btn btn--ghost" href="{{ site.resume }}" target="_blank" rel="noopener">Resume ↗</a>
+    </div>
+    <dl class="stats">
+      <div><dt>11</dt><dd>years engineering</dd></div>
+      <div><dt>23 → 13</dt><dd>minutes per 3D reconstruction</dd></div>
+      <div><dt>15</dt><dd>engineers led, across countries</dd></div>
+      <div><dt>{{ site.posts | size }}</dt><dd>articles written</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container about">
+    <div>
+      <p class="section-label">About</p>
+      <h2 class="section-title">A short, honest intro</h2>
+    </div>
+    <ul class="about__list">
+      <li><span class="about__icon">🧲</span><div><strong>By day</strong> I'm an HPC Specialist at Emtensor, working on electromagnetic image reconstruction for medical imaging. I got a 23-minute reconstruction down to 13, which mostly means less time staring at progress bars.</div></li>
+      <li><span class="about__icon">🤖</span><div><strong>On the AI side</strong> I build agentic systems: a lab experiment management system for imaging research, coding agents, MCP tools, and LLM judges that grade other LLMs. Someone has to keep the models honest.</div></li>
+      <li><span class="about__icon">🏥</span><div><strong>In healthcare</strong> I've learned that "it works on my machine" isn't enough. It also has to pass IEC 62304 and keep patient data safe.</div></li>
+      <li><span class="about__icon">🧱</span><div><strong>What I enjoy most</strong> is building the boring-but-solid frameworks that let a team ship faster without reinventing the wheel each sprint.</div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="expertise" class="section">
+  <div class="container">
+    <p class="section-label">Expertise</p>
+    <h2 class="section-title">What I can help with</h2>
+    <div class="expertise">
+      <div class="card exp"><span class="exp__n">01</span><h3>Agent architecture</h3><p>LLM agents with tool use, RAG and multi-step workflows, SWE coding agents, MCP servers and tools, LangGraph orchestration, human-in-the-loop checkpoints and guardrails.</p></div>
+      <div class="card exp"><span class="exp__n">02</span><h3>Evaluation & safety</h3><p>LLM-as-a-judge with multiple judges and a prompt association matrix for fair scoring, evaluation harnesses for coding agents, clinical metrics and explainability.</p></div>
+      <div class="card exp"><span class="exp__n">03</span><h3>GPU & HPC performance</h3><p>Multi-GPU, multi-node solvers and inference with CUDA, NCCL and MPI; 3D FDTD and Helmholtz solvers; profiling with Nsight Compute; TensorRT and Triton.</p></div>
+      <div class="card exp"><span class="exp__n">04</span><h3>Medical device software</h3><p>IEC 62304 lifecycle, SBOM and vulnerability management, HIPAA and PHI safeguards, PACS integration with Orthanc and OHIF, compliant cloud and on-premise deployment.</p></div>
+      <div class="card exp"><span class="exp__n">05</span><h3>Medical imaging AI</h3><p>MONAI 3D U-Net brain segmentation, CT and MRI stroke-lesion segmentation, DICOM and NIfTI pipelines, segmentation-to-permittivity maps for reconstruction.</p></div>
+      <div class="card exp"><span class="exp__n">06</span><h3>Retrieval & knowledge</h3><p>RAG pipelines, FAISS vector search, enterprise knowledge retrieval and API discovery, NVIDIA NIM-based serving.</p></div>
+      <div class="card exp"><span class="exp__n">07</span><h3>Frameworks & MLOps</h3><p>Plugin- and pipeline-oriented AI libraries that let junior engineers ship quickly; MLflow, DVC, GitHub Actions and Azure CI/CD.</p></div>
+      <div class="card exp"><span class="exp__n">08</span><h3>Technical leadership</h3><p>Technical vision and roadmaps, mentoring, engineering standards, and explaining AI to product, clinical and executive stakeholders.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="section">
+  <div class="container">
+    <p class="section-label">Journey</p>
+    <h2 class="section-title">Where I've been</h2>
+    <ol class="timeline">
+      <li><span class="timeline__when">Nov 2025 – now</span><div><h3>HPC Specialist · Emtensor India</h3><p>GPU solvers, AI segmentation and IEC 62304 software for electromagnetic medical imaging.</p></div></li>
+      <li><span class="timeline__when">May – Nov 2025</span><div><h3>AI Technical Lead & Consultant · Independent</h3><p>Agentic platforms, LLM-as-a-judge research, SWE agents and multi-GPU algorithms for global clients.</p></div></li>
+      <li><span class="timeline__when">2023 – 2025</span><div><h3>Associate Solution Architect · Matrix Comsec</h3><p>Edge and server AI: tracking, face recognition and anti-spoofing on small chips.</p></div></li>
+      <li><span class="timeline__when">2020 – 2023</span><div><h3>Senior Developer → Lead Developer · Cemtrex Technologies</h3><p>Real-time video analytics on GPUs, from a CPU prototype to a multi-stream product.</p></div></li>
+      <li><span class="timeline__when">2019 – 2020</span><div><h3>Senior Member of Technical Staff · Datametica</h3><p>Query migration with Apache Calcite: trees, optimisers and a lot of SQL.</p></div></li>
+      <li><span class="timeline__when">2015 – 2019</span><div><h3>System Engineer · Tata Consultancy Services</h3><p>Forecasting models and big-data pipelines for a global manufacturer.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="writing" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="section-label">Writing</p>
+        <h2 class="section-title">Latest from the blog</h2>
+      </div>
+      <a class="btn btn--ghost" href="{{ '/blog/' | relative_url }}">All posts →</a>
+    </div>
+    <div class="post-grid">
+      {% for p in site.posts limit:3 %}{% include post-card.html post=p %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container contact">
+    <div>
+      <p class="section-label">Contact</p>
+      <h2 class="section-title">Have a project, role or idea?</h2>
+      <p class="muted">Send a note about a job, consulting work or a collaboration, or just to say hi. I read everything, and reply faster if it involves GPUs.</p>
+      <ul class="contact__alt">
+        <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://github.com/{{ site.github }}" target="_blank" rel="noopener">GitHub ↗</a></li>
+      </ul>
+    </div>
+    <form class="card form" id="enquiry"
+          {% if site.formspree_id != "" %}action="https://formspree.io/f/{{ site.formspree_id }}" method="POST" data-mode="formspree"{% else %}data-mode="mailto" data-email="{{ site.email }}"{% endif %}>
+      <div class="form__row">
+        <label>Name<input name="name" type="text" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <label>What's it about?
+        <select name="topic">
+          <option>Job opportunity</option>
+          <option>Consulting / project</option>
+          <option>Collaboration</option>
+          <option>Just saying hi</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+      <button class="btn btn--primary" type="submit">Send message</button>
+      <p class="form__status" role="status"></p>
+    </form>
+  </div>
+</section>

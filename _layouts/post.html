@@ -1,0 +1,45 @@
+---
+layout: default
+body_class: page-post
+---
+{% assign words = content | strip_html | number_of_words %}
+{% assign mins = words | divided_by: 200 | plus: 1 %}
+{% assign topic_slug = page.topic | slugify %}
+<div class="read-progress" aria-hidden="true"><span></span></div>
+
+<article class="post">
+  <header class="post__header">
+    <a class="post__back" href="{{ '/blog/' | relative_url }}">← All posts</a>
+    <div class="post__meta">
+      <a class="chip chip--{{ topic_slug }}" href="{{ '/blog/' | relative_url }}?topic={{ topic_slug }}">{{ page.topic }}</a>
+      <span>{{ page.date | date: '%d %B %Y' }}</span>
+      <span aria-hidden="true">·</span>
+      <span>{{ mins }} min read</span>
+    </div>
+    <h1 class="post__title">{{ page.title }}</h1>
+    {% if page.summary %}<p class="post__summary">{{ page.summary }}</p>{% endif %}
+  </header>
+
+  <div class="post__body prose">
+    {{ content }}
+  </div>
+
+  <footer class="post__footer">
+    <div class="post__author">
+      <span class="nav__logo">CK</span>
+      <div>
+        <strong>{{ site.author }}</strong>
+        <p>HPC & AI engineer. Writes about GPUs, tracking, MLOps and the bugs in between.</p>
+      </div>
+      <a class="btn btn--ghost" href="{{ '/#contact' | relative_url }}">Get in touch</a>
+    </div>
+
+    {% assign related = site.posts | where: "topic", page.topic %}
+    {% assign shown = 0 %}
+    {% capture related_html %}{% for p in related %}{% if p.url != page.url and shown < 2 %}{% include post-card.html post=p %}{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}{% endcapture %}
+    {% if shown > 0 %}
+    <h2 class="section-label">More on {{ page.topic }}</h2>
+    <div class="post-grid post-grid--2">{{ related_html }}</div>
+    {% endif %}
+  </footer>
+</article>
