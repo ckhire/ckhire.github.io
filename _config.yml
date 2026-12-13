@@ -5,6 +5,7 @@ description: >-
   compliant healthcare software. Notes on CUDA, tracking, MLOps and AI system design.
 url: https://ckhire.github.io
 baseurl: ""
+timezone: Asia/Kolkata
 author: Chaitanya Khire
 email: ckhire91@gmail.com
 github: ckhire
